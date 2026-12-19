@@ -1,0 +1,7 @@
+<a class="card" href="{{ '/works/' | append: include.p.id | append: '/' | relative_url }}">
+  <div class="card-top"><span>{{ include.p.category }} · {{ include.p.role | join: " · " }}</span><span class="muted">{{ include.p.year }}</span></div>
+  <h3>{{ include.p.title }}</h3>
+  <p>{{ include.p.summary }}</p>
+  <div class="card-meta">{% if include.p.publisher %}{{ include.p.publisher }} · {% endif %}{{ include.p.format }} · {{ include.p.tools | join: ", " }}</div>
+  <span class="more">자세히 보기 →</span>
+</a>

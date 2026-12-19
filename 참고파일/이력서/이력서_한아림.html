@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>이력서 - 한아림 (가상)</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Malgun Gothic","맑은 고딕",sans-serif;color:#2b2b3a;font-size:10pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:296mm;overflow:hidden;padding:12mm 17mm;position:relative}
+header{display:flex;gap:6mm;align-items:center;border-bottom:.6mm solid #3b4a8c;padding-bottom:5mm;margin-bottom:5mm}
+header img{width:30mm;height:30mm;border-radius:50%;object-fit:cover;object-position:20% 75%}
+h1{font-size:24pt;color:#3b4a8c;line-height:1.2}
+h1 small{font-size:11pt;color:#777;font-weight:normal;margin-left:2mm}
+.role{font-size:12pt;color:#555}
+.contact{font-size:9.5pt;color:#666;margin-top:1mm}
+h2{font-size:12.5pt;color:#3b4a8c;margin:5mm 0 2mm;border-left:1.2mm solid #f2b84b;padding-left:2.5mm}
+.item{margin-bottom:3mm}
+.item .head{display:flex;justify-content:space-between;font-weight:bold}
+.item .head span:last-child{font-weight:normal;color:#777;font-size:9.5pt}
+.item .sub{font-size:9.5pt;color:#666}
+ul{margin-left:5mm}
+li{margin:.5mm 0}
+.tag{display:inline-block;background:#eef0fa;border-radius:2mm;padding:.3mm 2.2mm;margin:.5mm 1mm .5mm 0;font-size:9pt}
+.notice{position:absolute;bottom:8mm;left:18mm;right:18mm;text-align:center;font-size:8.5pt;color:#999}
+</style></head><body><div class="page">
+<header>
+  <img src="../portfolio/images/bomi-cover.jpg" alt="프로필">
+  <div>
+    <h1>한아림<small>Arim Han</small></h1>
+    <div class="role">어린이 그림책 작가 · 일러스트레이터</div>
+    <div class="contact">hello@example.com · example.com/arim-han · 서울</div>
+  </div>
+</header>
+
+<h2>소개</h2>
+<p>6~8세 어린이를 위한 그림책을 쓰고 그립니다. 수채화 질감의 따뜻한 화풍을 바탕으로, 생성형 AI 이미지 도구를 작가의 연출 아래 쓰는 작업 방식을 실험하고 있습니다. 아이가 혼자 읽어도, 어른이 소리 내어 읽어 주어도 좋은 이야기를 목표로 합니다.</p>
+
+<h2>프로젝트 이력</h2>
+<div class="item"><div class="head"><span>보미와 길 잃은 별 — 그림책 (글·그림)</span><span>2026</span></div>
+<div class="sub">달빛책방(가상) · A4 12쪽 · 삽화 6점 · 대표작</div>
+<ul><li>무서운 밤숲을 친구와 함께 건너 길 잃은 별을 돌려보내는 6~8세용 창작 그림책</li>
+<li>ChatGPT ImageGen으로 삽화를 생성하고, 표지를 기준 이미지로 삼아 캐릭터·화풍 일관성 유지</li>
+<li>글 쪽/그림 쪽 펼침면 구조, HTML·CSS로 A4 조판 후 PDF 출판 (원본 22MB → 경량본 2.2MB)</li></ul>
+<span class="tag">ChatGPT ImageGen</span><span class="tag">Codex CLI</span><span class="tag">HTML/CSS</span></div>
+
+<div class="item"><div class="head"><span>우리 동네 숲 탐험대 — 그림책 (삽화)</span><span>2025</span></div>
+<div class="sub">초록나무출판(가상) · B5 32쪽</div>
+<ul><li>계절별 곤충·새 삽화 28점 제작, 공원 답사 스케치 기반으로 생태 정확도 확보</li>
+<li>가상 어린이 그림책 공모전 우수상 수상</li></ul></div>
+
+<div class="item"><div class="head"><span>하루 한 장 감정 카드 (기획·디자인)</span><span>2025</span></div>
+<div class="sub">교육 콘텐츠 · 카드 24종</div>
+<ul><li>동물 캐릭터 24종으로 초등 저학년의 감정 표현을 돕는 카드 세트 기획·제작</li>
+<li>가상 초등학교 3개 학급 시범 사용, 말하기 활동 참여 증가에 대한 교사 의견 수렴</li></ul></div>
+
+<div class="item"><div class="head"><span>초등 독서교실 활동지 시리즈 (디자인·편집)</span><span>2024</span></div>
+<div class="sub">별빛독서교실(가상) · A4 활동지 40종</div>
+<ul><li>독서 지도사와 질문 구성을 함께 다듬고 학년별 난이도에 맞춰 레이아웃 설계</li></ul></div>
+
+<div class="item"><div class="head"><span>어린이 도서관 벽화 프로젝트 (디자인·현장 작업)</span><span>2023</span></div>
+<div class="sub">가상구립어린이도서관 · 벽면 12m</div>
+<ul><li>자원봉사자 15명과 3주간 작업, 아이 눈높이 하단부에 숨은그림찾기 배치</li></ul></div>
+
+<h2>기술</h2>
+<p><b>창작</b> 그림책 글쓰기 · 수채화 · 캐릭터 디자인 · 스토리보드<br>
+<b>도구</b> Photoshop · Illustrator · Figma · InDesign<br>
+<b>AI 활용</b> ImageGen 프롬프트 설계 · 기준 이미지 기반 캐릭터 일관성 유지 · Codex CLI 자동화<br>
+<b>기타</b> HTML/CSS 기초 · PDF 조판 · 독서 지도 협업</p>
+
+<h2>학력 · 수상</h2>
+<div class="item"><div class="head"><span>가상예술대학교 시각디자인학과 졸업</span><span>2015.03 – 2019.02</span></div></div>
+<div class="item"><div class="head"><span>가상 어린이 그림책 공모전 우수상</span><span>2025</span></div></div>
+<div class="item"><div class="head"><span>가상 일러스트 페어 신진작가상</span><span>2023</span></div></div>
+
+<div class="notice">※ 이 문서의 인물·단체·연락처·수상 내역은 홈페이지 제작 실습을 위한 가상 데이터입니다.</div>
+</div></body></html>

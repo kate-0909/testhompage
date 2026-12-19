@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% assign p = site.data.projects | where: "id", page.project | first %}
+<article class="container section work">
+  <a class="more" href="{{ '/#works' | relative_url }}">← 전체 작품</a>
+  <div class="section-head left">
+    <div class="eyebrow">{{ p.category }} · {{ p.year }}</div>
+    <h1>{{ p.title }}</h1>
+    <p>{{ p.summary }}</p>
+  </div>
+  {% if p.images.size > 0 %}
+  <img class="work-cover" src="{{ p.images[0] | relative_url }}" alt="{{ p.title }} 표지">
+  {% else %}
+  <div class="placeholder" role="img" aria-label="{{ p.title }} 이미지 준비 중"><span>{{ p.category }}</span></div>
+  {% endif %}
+  <div class="work-body">
+    <div>
+      <h2>소개</h2>
+      <p class="body-lg">{{ p.description }}</p>
+    </div>
+    <dl class="facts">
+      <dt>역할</dt><dd>{{ p.role | join: ", " }}</dd>
+      {% if p.publisher %}<dt>출판·의뢰</dt><dd>{{ p.publisher }}</dd>{% endif %}
+      <dt>규격</dt><dd>{{ p.format }}</dd>
+      <dt>도구</dt><dd>{{ p.tools | join: ", " }}</dd>
+    </dl>
+  </div>
+  {% include gallery.html p=p %}
+  {% if p.attachment %}{% include attachment-bar.html p=p %}{% endif %}
+</article>

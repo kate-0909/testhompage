@@ -1,0 +1,7 @@
+{% if include.p.images.size > 1 %}
+<div class="gallery">
+  {% for img in include.p.images %}{% unless forloop.first %}
+  <a href="{{ img | relative_url }}" target="_blank" rel="noopener"><img src="{{ img | relative_url }}" alt="{{ include.p.title }} 삽화 {{ forloop.index }}" loading="lazy"></a>
+  {% endunless %}{% endfor %}
+</div>
+{% endif %}

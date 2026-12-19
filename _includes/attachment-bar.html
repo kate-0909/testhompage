@@ -1,0 +1,7 @@
+<div class="attach-bar">
+  <div>
+    {% if include.p.publisher %}<b>{{ include.p.publisher }}</b> · {% endif %}{{ include.p.format }}<br>
+    {{ include.p.tools | join: " · " }}
+  </div>
+  {% if include.p.attachment %}<a class="btn btn-primary" href="{{ include.p.attachment.file | relative_url }}" target="_blank" rel="noopener">{{ include.p.attachment.label }}</a>{% endif %}
+</div>

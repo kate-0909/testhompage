@@ -1,0 +1,19 @@
+title: 한아림 Arim Han
+description: 어린이 그림책 작가 · 일러스트레이터 한아림의 포트폴리오
+lang: ko
+# GitHub Pages 배포 시 아래 두 줄을 실제 주소에 맞게 수정하세요.
+url: ""        # 예: https://<사용자명>.github.io
+baseurl: ""    # 프로젝트 사이트라면 예: /arim-han
+
+collections:
+  works:
+    output: true
+    permalink: /works/:name/
+
+exclude:
+  - 참고파일
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
