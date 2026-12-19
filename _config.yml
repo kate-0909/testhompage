@@ -13,6 +13,7 @@ collections:
 exclude:
   - 참고파일
   - README.md
+  - state.json
   - Gemfile
   - Gemfile.lock
   - vendor

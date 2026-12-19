@@ -1,8 +1,8 @@
 ---
 layout: home
 ---
-{% assign profile = site.data.profile %}
-{% assign featured = site.data.projects | where: "featured", true | first %}
+{% assign profile = site.data.state.profile %}
+{% assign featured = site.data.state.projects | where: "featured", true | first %}
 
 <section id="top" class="hero container">
   <svg class="star s1" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
@@ -30,7 +30,7 @@ layout: home
 
 <section class="stats">
   <div class="container stats-grid">
-    {% for h in site.data.highlights %}
+    {% for h in site.data.state.highlights %}
     <div><strong>{{ h.value }}</strong><span>{{ h.label }}</span></div>
     {% endfor %}
   </div>
@@ -53,7 +53,7 @@ layout: home
     <h2>그림책에서 교육 콘텐츠, 벽화까지</h2>
   </div>
   <div class="cards">
-    {% for p in site.data.projects %}{% unless p.featured %}{% include work-card.html p=p %}{% endunless %}{% endfor %}
+    {% for p in site.data.state.projects %}{% unless p.featured %}{% include work-card.html p=p %}{% endunless %}{% endfor %}
   </div>
 </section>
 
@@ -84,7 +84,7 @@ layout: home
     <h2>손과 도구, 그리고 AI</h2>
   </div>
   <div class="skills">
-    {% for g in site.data.skills %}
+    {% for g in site.data.state.skills %}
     <div class="skill-card">
       <h3>{{ g.group }}</h3>
       <div class="tags">{% for i in g.items %}<span>{{ i }}</span>{% endfor %}</div>

@@ -1,0 +1,42 @@
+{
+  "_readme": "프로젝트 진행 상태 기록용 파일입니다. 사이트 빌드에서는 제외됩니다(_config.yml exclude). 사이트 콘텐츠 데이터는 _data/state.json 입니다. 비밀번호·토큰 등 인증 정보는 절대 적지 않습니다.",
+  "project": "한아림 포트폴리오 홈페이지",
+  "updatedAt": "2026-12-19",
+  "stack": { "generator": "Jekyll (github-pages gem)", "hosting": "GitHub Pages (main 브랜치, / root)" },
+  "links": {
+    "repo": "https://github.com/kate-0909/testhompage",
+    "site": "https://kate-0909.github.io/testhompage/",
+    "designMockup": "https://claude.ai/artifact/P1sDypDkS9RPYYthAZMD1H"
+  },
+  "decisions": {
+    "reference": "cloudcannon.com (흰 배경, 굵은 헤드라인, 알약 버튼, 브라우저 창 목업)",
+    "palette": { "navy": "#1e2a78", "night": "#141c5a", "moon": "#f2b84b", "cream": "#fffdf7" },
+    "style": "둥글고 부드럽게 (큰 라운드, 별 장식)",
+    "structure": "한 페이지 홈 + 작품별 상세 페이지 (/works/<id>/)",
+    "font": "Noto Sans KR",
+    "pdfLink": "새 탭에서 열기"
+  },
+  "files": {
+    "content": "_data/state.json (profile, projects, skills, highlights)",
+    "pages": ["index.html", "_works/*.md"],
+    "layouts": ["_layouts/default.html", "_layouts/home.html", "_layouts/work.html"],
+    "style": "assets/css/main.css",
+    "source": "참고파일/ (원본 이력서·데이터, 빌드 제외)"
+  },
+  "done": [
+    "디자인 시안 확정 (아티팩트)",
+    "Jekyll 사이트 구축",
+    "GitHub 저장소 푸시 및 Pages 배포",
+    "배포 사이트 첫 화면·주요 URL 응답 확인"
+  ],
+  "todo": [
+    "스크롤 아래 섹션과 모바일 화면 눈으로 확인",
+    "작품 상세 페이지 화면 확인",
+    "미정: 이력서 PDF 버튼, 연도별 타임라인, 다크 모드, 삽화 확대 보기",
+    "가상 연락처(example.com)를 실제 값으로 교체할지 결정"
+  ],
+  "notes": [
+    "이 PC에는 Ruby 3.3이 설치되어 있으나 gem(bundle install)은 설치하지 않아 로컬 빌드는 하지 않았다.",
+    "git push 시 GitHub 로그인 창이 뜬다. 이 PC의 저장된 GitHub 로그인은 삭제된 상태."
+  ]
+}

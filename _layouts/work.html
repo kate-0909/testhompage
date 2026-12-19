@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign p = site.data.projects | where: "id", page.project | first %}
+{% assign p = site.data.state.projects | where: "id", page.project | first %}
 <article class="container section work">
   <a class="more" href="{{ '/#works' | relative_url }}">← 전체 작품</a>
   <div class="section-head left">
