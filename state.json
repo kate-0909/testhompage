@@ -2,7 +2,10 @@
   "_readme": "프로젝트 진행 상태 기록용 파일입니다. 사이트 빌드에서는 제외됩니다(_config.yml exclude). 사이트 콘텐츠 데이터는 _data/state.json 입니다. 비밀번호·토큰 등 인증 정보는 절대 적지 않습니다.",
   "project": "한아림 포트폴리오 홈페이지",
   "updatedAt": "2026-12-19",
-  "stack": { "generator": "Jekyll (github-pages gem)", "hosting": "GitHub Pages (main 브랜치, / root)" },
+  "stack": {
+    "generator": "Jekyll (github-pages gem)",
+    "hosting": "GitHub Pages (main 브랜치, / root)"
+  },
   "links": {
     "repo": "https://github.com/kate-0909/testhompage",
     "site": "https://kate-0909.github.io/testhompage/",
@@ -10,16 +13,31 @@
   },
   "decisions": {
     "reference": "cloudcannon.com (흰 배경, 굵은 헤드라인, 알약 버튼, 브라우저 창 목업)",
-    "palette": { "navy": "#1e2a78", "night": "#141c5a", "moon": "#f2b84b", "cream": "#fffdf7" },
+    "palette": {
+      "main(purple)": "#6d3fc0",
+      "deep": "#3b1f6e",
+      "accent(moon)": "#f2b84b",
+      "background(pink)": "#fff0f6",
+      "background2": "#ffe0ed",
+      "tag": "#f1e4ff"
+    },
     "style": "둥글고 부드럽게 (큰 라운드, 별 장식)",
     "structure": "한 페이지 홈 + 작품별 상세 페이지 (/works/<id>/)",
     "font": "Noto Sans KR",
-    "pdfLink": "새 탭에서 열기"
+    "pdfLink": "새 탭에서 열기",
+    "paletteHistory": "남색+노랑+크림 → 보라(메인)+분홍(배경) 으로 변경 (2026-12-19)"
   },
   "files": {
     "content": "_data/state.json (profile, projects, skills, highlights)",
-    "pages": ["index.html", "_works/*.md"],
-    "layouts": ["_layouts/default.html", "_layouts/home.html", "_layouts/work.html"],
+    "pages": [
+      "index.html",
+      "_works/*.md"
+    ],
+    "layouts": [
+      "_layouts/default.html",
+      "_layouts/home.html",
+      "_layouts/work.html"
+    ],
     "style": "assets/css/main.css",
     "source": "참고파일/ (원본 이력서·데이터, 빌드 제외)"
   },
